@@ -1,0 +1,225 @@
+
+/* PENGATURAN DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    width: 100%;
+    background-color: white;
+    padding: 15px 7%;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* LOGO WEBSITE */
+.logo-area img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    display: block;
+}
+
+.nama-website h2 {
+    color: #075b9a;
+    font-size: 22px;
+}
+
+.nama-website p {
+    color: #555;
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+/* NAVIGASI */
+nav {
+    background-color: #075b9a;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 18px;
+}
+
+nav a:hover,
+nav a.aktif {
+    color: #ffd166;
+}
+
+/* FOTO BACKGROUND KANTOR DESA */
+.hero {
+    width: 100%;
+    min-height: 460px;
+
+    background:
+        linear-gradient(
+            rgba(0, 35, 75, 0.55),
+            rgba(0, 35, 75, 0.55)
+        ),
+        url("../image/kantor_desa.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* TOMBOL PENGADUAN */
+.tombol {
+    display: inline-block;
+    background-color: #f0b429;
+    color: #222;
+    padding: 14px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.tombol:hover {
+    background-color: #ffd166;
+}
+
+/* TENTANG LAYANAN */
+.tentang {
+    padding: 60px 7%;
+    text-align: center;
+    background-color: #f4f7fb;
+}
+
+.tentang h2 {
+    color: #075b9a;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.deskripsi {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* KARTU LAYANAN */
+.layanan {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    width: 280px;
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+}
+
+.card h3 {
+    color: #075b9a;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.7;
+}
+
+/* FOOTER */
+footer {
+    background-color: #075b9a;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* TAMPILAN HP */
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 12px 5%;
+    }
+
+    .logo-area img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .nama-website h2 {
+        font-size: 16px;
+    }
+
+    .nama-website p {
+        font-size: 11px;
+    }
+
+    nav {
+        padding: 12px 5px;
+    }
+
+    nav a {
+        margin: 8px;
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 380px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero h2 {
+        font-size: 21px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+}
