@@ -1,0 +1,248 @@
+
+/* PENGATURAN DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background-color: white;
+    padding: 15px 7%;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-area img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.nama-website h2 {
+    color: #075b9a;
+    font-size: 22px;
+}
+
+.nama-website p {
+    color: #555;
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+/* NAVIGASI */
+nav {
+    background-color: #075b9a;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 18px;
+}
+
+nav a:hover,
+nav a.aktif {
+    color: #ffd166;
+}
+
+/* CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+/* SELAMAT DATANG */
+.selamat-datang {
+    margin-bottom: 30px;
+}
+
+.selamat-datang h1 {
+    color: #075b9a;
+    margin-bottom: 12px;
+}
+
+.selamat-datang p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* RINGKASAN */
+.ringkasan {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.kotak {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.ikon {
+    font-size: 35px;
+}
+
+.kotak h3 {
+    font-size: 28px;
+    color: #075b9a;
+    margin-bottom: 5px;
+}
+
+.kotak p {
+    color: #666;
+    font-size: 14px;
+}
+
+.menunggu h3 {
+    color: #e69b00;
+}
+
+.diproses h3 {
+    color: #075b9a;
+}
+
+.selesai h3 {
+    color: #198754;
+}
+
+/* INFORMASI */
+.informasi {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.informasi h2 {
+    color: #075b9a;
+    margin-bottom: 15px;
+}
+
+.informasi p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.tombol {
+    display: inline-block;
+    background-color: #075b9a;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.tombol:hover {
+    background-color: #034575;
+}
+
+/* PANDUAN */
+.panduan {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.panduan h2 {
+    color: #075b9a;
+    margin-bottom: 20px;
+}
+
+.panduan-item {
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.panduan-item:last-child {
+    border-bottom: none;
+}
+
+.panduan-item h3 {
+    color: #075b9a;
+    margin-bottom: 8px;
+}
+
+.panduan-item p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* FOOTER */
+footer {
+    background-color: #075b9a;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 800px) {
+    .ringkasan {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    header {
+        padding: 12px 5%;
+    }
+
+    .logo-area img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .nama-website h2 {
+        font-size: 17px;
+    }
+
+    .nama-website p {
+        font-size: 11px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+        font-size: 13px;
+    }
+
+    .ringkasan {
+        grid-template-columns: 1fr;
+    }
+
+    .informasi,
+    .panduan {
+        padding: 20px;
+    }
+
+    .selamat-datang h1 {
+        font-size: 23px;
+    }
+}

@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pengaduan Masyarakat Desa</title>
+
+    <link rel="stylesheet" href="../css/pengaduan.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo-area">
+            <img src="../image/logo_desa.png" alt="Logo Desa">
+
+            <div class="nama-website">
+                <h2>LAYANAN PENGADUAN DESA</h2>
+                <p>Media Pengaduan dan Aspirasi Masyarakat</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVIGASI -->
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="pengaduan.html" class="aktif">Pengaduan</a>
+        <a href="login.html">Login Admin</a>
+    </nav>
+
+    <!-- BAGIAN UTAMA -->
+    <main>
+
+        <section class="container">
+
+            <!-- JUDUL -->
+            <div class="judul">
+                <span class="label-judul">LAYANAN MASYARAKAT DESA</span>
+
+                <h1>FORM PENGADUAN MASYARAKAT</h1>
+
+                <p>
+                    Sampaikan pengaduan, keluhan, maupun aspirasi Anda
+                    demi mewujudkan pelayanan desa yang lebih baik,
+                    transparan, dan responsif.
+                </p>
+            </div>
+
+            <!-- INFORMASI -->
+            <div class="info-pengaduan">
+                <div class="info-icon">i</div>
+
+                <div>
+                    <h3>Informasi Pengaduan</h3>
+                    <p>
+                        Silakan isi formulir dengan data yang benar dan lengkap.
+                        Setiap pengaduan akan menjadi bahan perhatian
+                        pemerintah desa.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FORM -->
+            <div class="form-box">
+
+                <div class="form-header">
+                    <div>
+                        <h2>Formulir Pengaduan</h2>
+                        <p>Lengkapi informasi di bawah ini.</p>
+                    </div>
+
+                    <span class="wajib">* Wajib diisi</span>
+                </div>
+
+                <form action="proses_pengaduan.php"
+                      method="POST"
+                      enctype="multipart/form-data">
+
+                    <!-- DATA DIRI -->
+                    <div class="form-section">
+
+                        <h3>
+                            <span class="nomor">01</span>
+                            Identitas Pelapor
+                        </h3>
+
+                        <div class="form-grid">
+
+                            <div class="form-group">
+                                <label>Nama Lengkap <span>*</span></label>
+                                <input
+                                    type="text"
+                                    name="nama"
+                                    placeholder="Masukkan nama lengkap"
+                                    required>
+                            </div>
+
+                            <div class="form-group">
+                                <label>NIK <span>*</span></label>
+                                <input
+                                    type="text"
+                                    name="nik"
+                                    placeholder="Masukkan 16 digit NIK"
+                                    maxlength="16"
+                                    pattern="[0-9]{16}"
+                                    inputmode="numeric"
+                                    required>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Nomor Telepon <span>*</span></label>
+                                <input
+                                    type="tel"
+                                    name="telepon"
+                                    placeholder="Contoh: 08xxxxxxxxxx"
+                                    required>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Alamat Lengkap <span>*</span></label>
+                                <textarea
+                                    name="alamat"
+                                    rows="3"
+                                    placeholder="Masukkan alamat lengkap"
+                                    required></textarea>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="garis"></div>
+
+                    <!-- DATA PENGADUAN -->
+                    <div class="form-section">
+
+                        <h3>
+                            <span class="nomor">02</span>
+                            Informasi Pengaduan
+                        </h3>
+
+                        <div class="form-group">
+                            <label>Kategori Pengaduan <span>*</span></label>
+
+                            <select name="kategori" required>
+                                <option value="">-- Pilih Kategori Pengaduan --</option>
+                                <option value="Infrastruktur">Infrastruktur</option>
+                                <option value="Pelayanan Desa">Pelayanan Desa</option>
+                                <option value="Bantuan Sosial">Bantuan Sosial</option>
+                                <option value="Kesehatan">Kesehatan</option>
+                                <option value="Pendidikan">Pendidikan</option>
+                                <option value="Lainnya">Lainnya</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Judul Pengaduan <span>*</span></label>
+
+                            <input
+                                type="text"
+                                name="judul"
+                                placeholder="Tuliskan judul pengaduan Anda"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Isi Pengaduan <span>*</span></label>
+
+                            <textarea
+                                name="isi"
+                                rows="6"
+                                placeholder="Jelaskan permasalahan atau aspirasi Anda secara lengkap..."
+                                required></textarea>
+                        </div>
+
+                    </div>
+
+                    <div class="garis"></div>
+
+                    <!-- BUKTI FOTO -->
+                    <div class="form-section">
+
+                        <h3>
+                            <span class="nomor">03</span>
+                            Lampiran Bukti
+                        </h3>
+
+                        <div class="form-group">
+                            <label>Upload Foto Bukti</label>
+
+                            <input
+                                type="file"
+                                name="foto"
+                                accept="image/jpeg,image/png,image/jpg">
+
+                            <small>
+                                Format foto JPG, JPEG, atau PNG.
+                                Lampiran bersifat opsional.
+                            </small>
+                        </div>
+
+                    </div>
+
+                    <!-- TOMBOL -->
+                    <div class="tombol-form">
+
+                        <button type="submit" class="btn-kirim">
+                            KIRIM PENGADUAN
+                        </button>
+
+                        <button type="reset" class="btn-reset">
+                            RESET FORMULIR
+                        </button>
+
+                    </div>
+
+                    <p class="catatan">
+                        Pastikan seluruh informasi yang Anda masukkan
+                        sudah benar sebelum mengirim pengaduan.
+                    </p>
+
+                </form>
+            </div>
+
+            <!-- LOGIN ADMIN -->
+            <div class="login-admin">
+
+                <div>
+                    <h3>Administrator Desa</h3>
+                    <p>Masuk ke halaman administrator untuk mengelola pengaduan masyarakat.</p>
+                </div>
+
+                <a href="login.html" class="tombol-admin">
+                    LOGIN ADMIN
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>LAYANAN PENGADUAN DESA</h3>
+
+        <p>
+            Bersama Membangun Desa yang Lebih Baik
+        </p>
+
+        <div class="footer-line"></div>
+
+        <small>
+            &copy; 2026 Layanan Pengaduan dan Aspirasi Masyarakat Desa.
+            Semua Hak Dilindungi.
+        </small>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

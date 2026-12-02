@@ -1,0 +1,169 @@
+
+/* PENGATURAN DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+
+    /* BACKGROUND FOTO KANTOR DESA */
+    background:
+        linear-gradient(
+            rgba(0, 35, 75, 0.75),
+            rgba(0, 35, 75, 0.75)
+        ),
+        url("../image/kantor_desa.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* KOTAK LOGIN */
+.login-container {
+    width: 90%;
+    max-width: 420px;
+
+    background-color: rgba(255, 255, 255, 0.97);
+
+    padding: 40px 35px;
+    border-radius: 15px;
+
+    text-align: center;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.30);
+}
+
+/* LOGO DESA */
+.login-container img {
+    width: 100px;
+    height: 100px;
+
+    object-fit: contain;
+
+    margin-bottom: 15px;
+}
+
+/* JUDUL LOGIN */
+.login-container h2 {
+    color: #075b9a;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+/* DESKRIPSI */
+.login-container p {
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* FORM LOGIN */
+form {
+    text-align: left;
+}
+
+/* LABEL */
+form label {
+    display: block;
+    font-weight: bold;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+/* INPUT */
+form input {
+    width: 100%;
+    padding: 13px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+    font-size: 14px;
+    background-color: #fff;
+}
+
+/* EFEK INPUT */
+form input:focus {
+    outline: none;
+    border-color: #075b9a;
+
+    box-shadow: 0 0 5px rgba(7, 91, 154, 0.3);
+}
+
+/* TOMBOL LOGIN */
+form button {
+    width: 100%;
+    padding: 14px;
+
+    margin-top: 28px;
+
+    background-color: #075b9a;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* HOVER TOMBOL */
+form button:hover {
+    background-color: #034575;
+    transform: translateY(-2px);
+}
+
+/* KEMBALI KE BERANDA */
+.kembali {
+    display: inline-block;
+    margin-top: 25px;
+
+    color: #075b9a;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.kembali:hover {
+    color: #034575;
+    text-decoration: underline;
+}
+
+/* TAMPILAN HP */
+@media screen and (max-width: 600px) {
+
+    .login-container {
+        padding: 30px 22px;
+    }
+
+    .login-container img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .login-container h2 {
+        font-size: 21px;
+    }
+
+    body {
+        background-attachment: scroll;
+    }
+}

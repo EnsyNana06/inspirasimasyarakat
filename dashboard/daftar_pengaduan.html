@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Pengaduan Admin</title>
+    <link rel="stylesheet" href="../css/daftar_pengaduan.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-kiri">
+            <img src="../image/logo_desa.png" alt="Logo Desa">
+            <div>
+                <h2>ADMIN DESA</h2>
+                <p>Layanan Pengaduan dan Aspirasi Masyarakat</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVIGASI -->
+    <nav>
+        <a href="dashboard_admin.html">Dashboard</a>
+        <a href="daftar_pengaduan.html" class="aktif">Daftar Pengaduan</a>
+        <a href="login.html">Logout</a>
+    </nav>
+
+    <!-- KONTEN -->
+    <main class="container">
+
+        <div class="judul">
+            <h1>DAFTAR PENGADUAN MASYARAKAT</h1>
+            <p>Kelola dan tindak lanjuti pengaduan yang masuk dari masyarakat desa.</p>
+        </div>
+
+        <!-- RINGKASAN -->
+        <div class="ringkasan">
+
+            <div class="kotak">
+                <h3>12</h3>
+                <p>Total Pengaduan</p>
+            </div>
+
+            <div class="kotak menunggu">
+                <h3>5</h3>
+                <p>Menunggu</p>
+            </div>
+
+            <div class="kotak proses">
+                <h3>4</h3>
+                <p>Diproses</p>
+            </div>
+
+            <div class="kotak selesai">
+                <h3>3</h3>
+                <p>Selesai</p>
+            </div>
+
+        </div>
+
+        <!-- TABEL PENGADUAN -->
+        <div class="tabel-box">
+
+            <h2>Data Pengaduan Masuk</h2>
+
+            <div class="pencarian">
+                <input type="text" placeholder="Cari nama atau judul pengaduan...">
+                <button type="button">Cari</button>
+            </div>
+
+            <div class="tabel-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama Pelapor</th>
+                            <th>Kategori</th>
+                            <th>Judul Pengaduan</th>
+                            <th>Tanggal</th>
+                            <th>Status</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Andi</td>
+                            <td>Infrastruktur</td>
+                            <td>Jalan Desa Rusak</td>
+                            <td>01-12-2026</td>
+                            <td><span class="status menunggu">Menunggu</span></td>
+                            <td>
+                                <a href="detail_pengaduan.html" class="detail">Detail</a>
+                                <a href="proses_pengaduan_admin.html" class="proses">Proses</a>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td>Budi</td>
+                            <td>Kebersihan</td>
+                            <td>Sampah Menumpuk</td>
+                            <td>01-12-2026</td>
+                            <td><span class="status proses">Diproses</span></td>
+                            <td>
+                                <a href="detail_pengaduan.html" class="detail">Detail</a>
+                                <a href="proses_pengaduan_admin.html" class="proses">Proses</a>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td>Siti</td>
+                            <td>Pelayanan</td>
+                            <td>Pelayanan Administrasi</td>
+                            <td>30-11-2026</td>
+                            <td><span class="status selesai">Selesai</span></td>
+                            <td>
+                                <a href="detail_pengaduan.html" class="detail">Detail</a>
+                                <a href="proses_pengaduan_admin.html" class="proses">Proses</a>
+                            </td>
+                        </tr>
+
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Layanan Pengaduan dan Aspirasi Masyarakat Desa</p>
+    </footer>
+
+</body>
+</html>

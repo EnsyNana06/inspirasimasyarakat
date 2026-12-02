@@ -1,0 +1,324 @@
+
+/* ==============================
+   PENGATURAN DASAR
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f0f4f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ==============================
+   HEADER
+================================ */
+header {
+    background: linear-gradient(135deg, #ffffff, #eaf4fc);
+    padding: 20px 7%;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo-area img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.logo-area img:hover {
+    transform: scale(1.08);
+}
+
+.nama-website h2 {
+    color: #075b9a;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.nama-website p {
+    color: #64748b;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* ==============================
+   NAVIGASI
+================================ */
+nav {
+    background: linear-gradient(90deg, #034575, #0879bd);
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 20px;
+    padding: 8px 5px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover,
+nav a.aktif {
+    color: #ffd166;
+    transform: translateY(-2px);
+}
+
+/* ==============================
+   CONTAINER
+================================ */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 50px auto;
+}
+
+/* ==============================
+   JUDUL
+================================ */
+.judul {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.judul h1 {
+    color: #075b9a;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.judul p {
+    color: #64748b;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+/* ==============================
+   FORM
+================================ */
+.form-box {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(7, 91, 154, 0.09);
+    border: 1px solid #e5edf5;
+    transition: box-shadow 0.3s ease;
+}
+
+.form-box:hover {
+    box-shadow: 0 12px 35px rgba(7, 91, 154, 0.13);
+}
+
+form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 9px;
+    margin-top: 20px;
+    color: #334155;
+    font-size: 14px;
+}
+
+form input,
+form textarea,
+form select {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #d5dee8;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f9fbfd;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+form input:hover,
+form textarea:hover,
+form select:hover {
+    border-color: #8bbce0;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+    outline: none;
+    border-color: #0879bd;
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(8, 121, 189, 0.12);
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+/* ==============================
+   TOMBOL FORM
+================================ */
+form button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 28px;
+    background: linear-gradient(90deg, #075b9a, #0879bd);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+form button:hover {
+    background: linear-gradient(90deg, #034575, #075b9a);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(7, 91, 154, 0.25);
+}
+
+form button:active {
+    transform: scale(0.98);
+}
+
+form button.reset {
+    margin-top: 12px;
+    background: #64748b;
+}
+
+form button.reset:hover {
+    background: #475569;
+}
+
+/* ==============================
+   LOGIN ADMIN
+================================ */
+.login-admin {
+    text-align: center;
+    margin: 40px 0;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.login-admin p {
+    margin-bottom: 18px;
+    color: #64748b;
+    font-size: 15px;
+}
+
+.tombol-admin {
+    display: inline-block;
+    background: linear-gradient(90deg, #075b9a, #0879bd);
+    color: white;
+    padding: 13px 30px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.tombol-admin:hover {
+    background: #034575;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(7, 91, 154, 0.2);
+}
+
+/* ==============================
+   FOOTER
+================================ */
+footer {
+    background: linear-gradient(90deg, #034575, #075b9a);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 14px;
+    margin-top: 50px;
+}
+
+/* ==============================
+   RESPONSIVE MOBILE
+================================ */
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    .logo-area {
+        gap: 12px;
+    }
+
+    .logo-area img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .nama-website h2 {
+        font-size: 17px;
+    }
+
+    .nama-website p {
+        font-size: 11px;
+    }
+
+    nav {
+        padding: 12px 5px;
+    }
+
+    nav a {
+        margin: 5px 8px;
+        padding: 6px 2px;
+        font-size: 13px;
+    }
+
+    .container {
+        width: 92%;
+        margin: 30px auto;
+    }
+
+    .judul h1 {
+        font-size: 23px;
+    }
+
+    .judul p {
+        font-size: 13px;
+    }
+
+    .form-box {
+        padding: 22px 18px;
+        border-radius: 10px;
+    }
+
+    form input,
+    form textarea,
+    form select {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .login-admin {
+        padding: 20px 15px;
+    }
+
+    footer {
+        padding: 20px 10px;
+        font-size: 12px;
+    }
+}
